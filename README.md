@@ -1,4 +1,4 @@
-# poferrraz
+# poferraz
 
 I build AI tools, agent skills, and local guardrails for people who want useful results without becoming developers. I choose the problem, define what a trustworthy result looks like, and review what gets published. I use AI assistants to help write and test the code.
 
